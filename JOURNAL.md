@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 2 | 19.2h | 7 |
+| Week 5 | Tier 2 | 18.9h | 7 |
 
 ## Contents
 
@@ -151,7 +151,7 @@ I originally considered using a different color mask because it looks cool, but 
 
 ### 2026-12-12: # updating BOM
 
-**1h**
+**0.7h**
 
 # updating BOM
 

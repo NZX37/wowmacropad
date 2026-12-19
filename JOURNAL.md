@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 2 | 18.9h | 7 |
+| Week 5 | Tier 2 | 19.4h | 7 |
 
 ## Contents
 
@@ -110,7 +110,7 @@ ground fill!!
 
 ### 2026-11-08: # CAD!!
 
-**2h**
+**2.5h**
 
 # CAD!!
 ## import

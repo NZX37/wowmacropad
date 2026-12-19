@@ -17112,7 +17112,7 @@
 			(at -0.5 -2.1 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "afdf229e-0ff2-42bb-b25e-d1db658ed3dd")
+			(uuid "ed4fa162-3f76-48d0-b415-28ceb7a05c4d")
 			(effects
 				(font
 					(size 1 1)
@@ -17123,7 +17123,7 @@
 		(property "Value" "RotaryEncoder"
 			(at 17 3.9 0)
 			(layer "F.Fab")
-			(uuid "adf1c395-95ee-4e31-ab7b-48239b638b60")
+			(uuid "865fbe51-f80c-425a-ae11-ec47d2ab1b6a")
 			(effects
 				(font
 					(size 1 1)
@@ -17136,7 +17136,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e2bba953-72eb-43b8-8be3-058e4848104e")
+			(uuid "3822cb33-db3e-4b2f-b1e6-1fbaaf4a42a4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17149,7 +17149,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "82022aaf-8cdc-4628-9c1b-c1da9b9bbf5f")
+			(uuid "84053489-abc3-4533-8be0-7900a15a53e5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17481,7 +17481,6 @@
 			(drill oval 2.8 1.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "GND")
 			(uuid "870f1627-e415-4275-a8cf-65bbbe359c4f")
 		)
 		(pad "MP" thru_hole rect
@@ -17490,7 +17489,6 @@
 			(drill oval 2.8 1.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "GND")
 			(uuid "39ff5d55-3dd2-41a7-9e68-bdeec6895749")
 		)
 		(pad "S1" thru_hole circle

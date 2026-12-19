@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 2 | 19h | 7 |
+| Week 5 | Tier 2 | 19.2h | 7 |
 
 ## Contents
 
@@ -166,7 +166,7 @@ I took the csv from the github from hackclub then converted it to md format so i
 
 ### 2026-12-19: # I am an idiot
 
-**1h**
+**1.2h**
 
 # I am an idiot
 ## tl;dr

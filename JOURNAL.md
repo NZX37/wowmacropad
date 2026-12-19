@@ -178,6 +178,9 @@ I dont know how to ground apparently. tysm to the reviewer for reminding me. Som
 
 ![image](https://halflife.hackclub-assets.com/sessions/u4daV3AON4Vg7wKuOmDpozDubBrsNyfk/edfe3a23ab5ed05b6e4b675af895d6d0dc130f83a850374c6d92f0e464f79764.png)
 Github
-##resistors to stop LED burning
+## resistors to stop LED burning
 
 ![image](https://halflife.hackclub-assets.com/sessions/u4daV3AON4Vg7wKuOmDpozDubBrsNyfk/86cf9a7fbd5e51934cf7910bbcd75fbcd3d276b8a989a508e736ea1d0718f96b.png)
+PCB
+
+![image](https://halflife.hackclub-assets.com/sessions/u4daV3AON4Vg7wKuOmDpozDubBrsNyfk/b5d396e5ef2c9ea48e943c3d7fcc357b2aebb4a3dd04e01caafd5ee2193252d8.png)

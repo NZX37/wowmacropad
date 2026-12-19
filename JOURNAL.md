@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 5 | Tier 2 | 18.4h | 7 |
+| Week 5 | Tier 2 | 19h | 7 |
 
 ## Contents
 
@@ -166,7 +166,7 @@ I took the csv from the github from hackclub then converted it to md format so i
 
 ### 2026-12-19: # I am an idiot
 
-**0.4h**
+**1h**
 
 # I am an idiot
 ## tl;dr
@@ -178,3 +178,6 @@ I dont know how to ground apparently. tysm to the reviewer for reminding me. Som
 
 ![image](https://halflife.hackclub-assets.com/sessions/u4daV3AON4Vg7wKuOmDpozDubBrsNyfk/edfe3a23ab5ed05b6e4b675af895d6d0dc130f83a850374c6d92f0e464f79764.png)
 Github
+##resistors to stop LED burning
+
+![image](https://halflife.hackclub-assets.com/sessions/u4daV3AON4Vg7wKuOmDpozDubBrsNyfk/86cf9a7fbd5e51934cf7910bbcd75fbcd3d276b8a989a508e736ea1d0718f96b.png)

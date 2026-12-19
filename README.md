@@ -14,6 +14,9 @@ wowmacropad is a macropad with a joystick on the side, a screen and a rotary enc
 - Status LEDs
 - tft screen
 
+## What is it
+A macropad with a 4x5 input matrix using tactile switches(yum) to send customizable commands to the device connected via BLE(supported on eps32 s3). firmware will sweep the rows and if any column gpios read, the signal is sent! A rotary encoder also has the ability to change functions like volume etc. There are two status LEDs for power and bluetooth and a TFT screen connected using headers to show information. The board itself is ESP32-S3-DEVKIT-LIPO which has a slot for the LIPO battery(how convienient!) which means easy recharging and also that the project is a battery powered rechargeable one.
+
 ## Design files
 
 KiCad source files are in [`kicad files/`](kicad%20files/). The schematic and board previews are shown below.
